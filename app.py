@@ -3,7 +3,7 @@ import pandas as pd
 import plotly.express as px
 import streamlit as st
 
-DATA = Path(__file__).parent / "data"
+DATA = Path(__file__).parent 
 LAUNCH = pd.Timestamp("2026-09-28")
 COLORS = {"Night": "#4451a8", "Day": "#d98c10"}
 
